@@ -9,6 +9,7 @@ Author - Mohammad Saoud
 | ------- |
 | [0001-two-sum](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0485-max-consecutive-ones](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 ## Hash Table
 |  |
