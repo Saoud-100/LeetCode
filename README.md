@@ -55,4 +55,12 @@ Author - Mohammad Saoud
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Linked List
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
