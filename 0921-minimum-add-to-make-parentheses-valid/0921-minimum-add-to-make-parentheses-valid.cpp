@@ -1,25 +1,19 @@
 class Solution {
 public:
     int minAddToMakeValid(string s) {
-        int openCount = 0, closeCount = 0;
         stack<char> st;
 
         for(auto ch : s){
-            if(ch == '('){
-                st.push(ch);
-                openCount++;
-            }
-            else{
-                if(!st.empty()){
-                    st.pop();
-                    openCount--;
-                }
-                else{
-                    closeCount++;
-                }
-            }
+            if(!st.empty() && st.top() == '(' && ch == ')') st.pop();
+            else st.push(ch);
         }
 
-        return openCount + closeCount;
+        int count = 0;
+        while(!st.empty()) {
+            count++;
+            st.pop();
+        }
+
+        return count;
     }
 };
