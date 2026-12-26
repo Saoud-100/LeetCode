@@ -58,6 +58,7 @@ Author - Mohammad Saoud
 ## Linked List
 |  |
 | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0203-remove-linked-list-elements](https://github.com/Saoud-100/LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
 ## Recursion
 |  |
